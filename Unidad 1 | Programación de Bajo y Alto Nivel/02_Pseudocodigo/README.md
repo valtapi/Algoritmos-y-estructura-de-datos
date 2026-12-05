@@ -12,4 +12,5 @@ En este apartado se encuentran los ejercicios de pseudocódigo realizados durant
 
 
 Con estos ejercicios practiqué cómo dividir un problema en pasos, ordenar instrucciones y plantear soluciones mediante algoritmos.
+Para consultar los ejercicios entra al documento llamado "pseudocodigos.ipynb".
 
