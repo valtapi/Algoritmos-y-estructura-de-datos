@@ -8,8 +8,6 @@ En esta unidad se utilizan diferentes estructuras de control para organizar inst
 
 * 🔹 Estructuras secuenciales.
 * 🔹 Estructuras Condicionales e Iterativas
-* 🔹 Condicionales múltiples.
-* 🔹 Condicionales anidadas.
 * 🔹 Ciclo for.
 * 🔹 Ciclo while.
 
