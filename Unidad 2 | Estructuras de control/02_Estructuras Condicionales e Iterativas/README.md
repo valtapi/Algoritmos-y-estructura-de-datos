@@ -27,7 +27,7 @@ En esta sección se trabaja con los ciclos o bucles, que permiten repetir instru
 ## 📚 Temas y ejemplos:
 
 * 🔸 Ciclo for: permite repetir un bloque de instrucciones una cantidad determinada de veces o recorrer elementos de una colección.
-* 
+
 #### ‼️Para consultar los ejemplos entra al documento llamado "Estructuras iterativas.ipynb".
 
 
