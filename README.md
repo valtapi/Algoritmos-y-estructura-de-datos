@@ -4,11 +4,12 @@
 
 Este espacio contiene mis trabajos, ejercicios y prácticas de programación realizados al rededor del semestre.
 
-🎯 Objetivo: compartir mi aprendizaje y los conocimientos que he adquirido sobre programación, algoritmos y estructuras de datos.
+#### 🎯 Objetivo: 
+compartir mi aprendizaje y los conocimientos que he adquirido sobre programación, algoritmos y estructuras de datos.
 
+![Portada del repositorio](./portada.png)
 
-
-### 📂 
+# 📂 
 
 El repositorio está dividido en cuatro unidades, cada una enfocada en diferentes temas de programación.
 
