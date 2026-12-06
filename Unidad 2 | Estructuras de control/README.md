@@ -7,8 +7,7 @@ En esta unidad se utilizan diferentes estructuras de control para organizar inst
 ## 📚 Temas que se trabajaron
 
 * 🔹 Estructuras secuenciales.
-* 🔹 Estructuras Condicionales e Iterativas
-* 🔹 Ciclo for.
+* 🔹 Estructuras Condicionales e Iterativas (FOR)
 * 🔹 Ciclo while.
 
 ## 💻 Ejercicios realizados
