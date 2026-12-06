@@ -1,4 +1,4 @@
-# Algoritmos-y-estructura-de-datos-en-Python
+# Algoritmos-y-estructura-de-datos
 ¡Bienvenido a mi repositorio! 👋
 En este espacio se veran mis practicas y actividades de Python realizadas durante el semestre.
 
