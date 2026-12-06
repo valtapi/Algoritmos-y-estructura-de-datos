@@ -22,5 +22,6 @@ Además de los ejercicios anteriores, también trabajé con otros problemas para
 ### -Compras en una tienda: consultar saldo disponible 
 ### -Límite de velocidad: utilizar condiciones para evaluar si se cumple o se supera un límite de velocidad.
 ### -Requisitos para una computadora: comprobar si se cumplen determinadas condiciones o requisitos de una computadora.
+### -Programa de condiciones para un robot : evaluar diferentes condiciones relacionadas con el funcionamiento de un robot. El objetivo es determinar si cumple con las condiciones necesarias para funcionar.
 
-Para consultar estos ejercicios, entra al documento llamado "Ejercicios condicionales.ipynb"
+#### ‼️Para consultar estos ejercicios, entra al documento llamado "Ejercicios condicionales.ipynb" y "Robot_Actividad.ipynb".
