@@ -14,3 +14,13 @@ En este apartado se encuentran los ejercicios de pseudocódigo realizados durant
 Con estos ejercicios practiqué cómo dividir un problema en pasos, ordenar instrucciones y plantear soluciones mediante algoritmos.
 Para consultar los ejercicios entra al documento llamado "pseudocodigos.ipynb".
 
+## 📚 Otros ejercicios realizados
+
+Además de los ejercicios anteriores, también trabajé con otros problemas para practicar la lógica de programación y el uso de condiciones.
+
+### -Aprobación de un estudiante: comprobar si la calificación de un estudiante es mayor a 6 para determinar si es aprobatoria.
+### -Compras en una tienda: consultar saldo disponible 
+### -Límite de velocidad: utilizar condiciones para evaluar si se cumple o se supera un límite de velocidad.
+### -Requisitos para una computadora: comprobar si se cumplen determinadas condiciones o requisitos de una computadora.
+
+Para consultar estos ejercicios, entra al documento llamado "Ejercicios condicionales.ipynb"
