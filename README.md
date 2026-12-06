@@ -34,6 +34,8 @@ Dentro de ellas se encuentran:
 
 ¡Gracias por visitar mi repositorio! 🧠
 
+ repositorio de: Valeria Tapia Moreno 
+
 
 
 
