@@ -1,10 +1,10 @@
 # 🐍 02. Estructuras condicionales e iterativas
 
-## 📌Las estructuras condicionales e iterativas son herramientas importantes en la programación, ya que permiten controlar las acciones que realiza un programa en Python.
+### 📌Las estructuras condicionales e iterativas son herramientas importantes en la programación, ya que permiten controlar las acciones que realiza un programa en Python.
 
-### 🔹 Estructuras condicionales: permiten que un programa tome decisiones dependiendo de si se cumple o no una condición. Esto hace posible que el programa realice diferentes acciones según los datos que recibe.
+#### 🔹 Estructuras condicionales: permiten que un programa tome decisiones dependiendo de si se cumple o no una condición. Esto hace posible que el programa realice diferentes acciones según los datos que recibe.
 
-### 🔹 Estructuras iterativas: permiten repetir instrucciones varias veces mediante ciclos o bucles, evitando tener que escribir el mismo código repetidamente.
+#### 🔹 Estructuras iterativas: permiten repetir instrucciones varias veces mediante ciclos o bucles, evitando tener que escribir el mismo código repetidamente.
 
 
 
