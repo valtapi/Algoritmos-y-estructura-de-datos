@@ -21,4 +21,4 @@ El ciclo while permite repetir un bloque de instrucciones mientras una condició
 
 La instrucción break permite detener un ciclo inmediatamente, aunque su condición todavía sea verdadera. Se utiliza cuando se necesita salir de un ciclo al cumplirse una situación específica.
 
-### En el documento "Break.ipynb" se encuentra un ejercicio donde se hace uso del break
+#### En el documento "Break.ipynb" se encuentra un ejercicio donde se hace uso del break
