@@ -7,10 +7,9 @@ En esta unidad se utilizan diferentes estructuras de control para organizar inst
 ## 📚 Temas que se trabajaron
 
 * 🔹 Estructuras secuenciales.
-* 🔹 Estructuras condicionales.
+* 🔹 Estructuras Condicionales e Iterativas
 * 🔹 Condicionales múltiples.
 * 🔹 Condicionales anidadas.
-* 🔹 Estructuras iterativas.
 * 🔹 Ciclo for.
 * 🔹 Ciclo while.
 
